@@ -26,3 +26,9 @@ Owner: Abyan (hello@workflotics.com). Goal: fully automatic reels to Instagram +
 
 ## Brand images (owner approved for reels)
 Real-photo style images live in brand-images/ (hero, ai-ad-videos, 3d-websites, voice-agents, workflow-automation, property-tours). Use them as backgrounds, cutaways or b-roll in future reels where the topic fits (e.g. voice agents reel uses the voice-agents card, 3D websites reel uses the 3d-websites card). Keep clear empty space top and bottom. Fetch via jsDelivr pinned to a commit like the mp4s.
+
+## UGC bank (from 3 Dec 2026)
+- Engine in ugc-engine/ (bank.py -> bank.json, 90 unique reels, Mon-Sat from 2026-12-03). Heavy frame dirs live only in /home/claude/ugc/work.
+- Render next 6: cd /home/claude/ugc/work; start http.server 8765 there; python3 plan_bank.py N..N+5; ./run6.sh rNNN ... (about 10 min each).
+- Copy S-rNNN.mp4 to reels/ugc-rNNN.mp4, write captions (tools/captions-ugc-wK.json, 1400-1600 chars, 5 hashtags, no em dashes, no tap-link CTA), push, then upload_media via jsDelivr pinned to commit and create_post (13:00 UTC, both accounts, no auto_comment).
+- Publer max 10 scheduled at once. After bank ends (about 17 Mar 2027) remake earliest reels in the then-current style.
