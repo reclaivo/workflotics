@@ -32,3 +32,6 @@ Real-photo style images live in brand-images/ (hero, ai-ad-videos, 3d-websites, 
 - Render next 6: cd /home/claude/ugc/work; start http.server 8765 there; python3 plan_bank.py N..N+5; ./run6.sh rNNN ... (about 10 min each).
 - Copy S-rNNN.mp4 to reels/ugc-rNNN.mp4, write captions (tools/captions-ugc-wK.json, 1400-1600 chars, 5 hashtags, no em dashes, no tap-link CTA), push, then upload_media via jsDelivr pinned to commit and create_post (13:00 UTC, both accounts, no auto_comment).
 - Publer max 10 scheduled at once. After bank ends (about 17 Mar 2027) remake earliest reels in the then-current style.
+
+## Script safety rule (ElevenLabs credits)
+Free plan credits refresh monthly. NEVER delete scripts. All voiceover texts live in ugc-engine/bank.py (VO dict, 15 lines per theme, 40 generated + 5 original). If credits run out, reuse the earliest lines already generated and recycle the bank instead of generating new ones. Keep old scripts forever.
