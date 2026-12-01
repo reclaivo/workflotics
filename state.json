@@ -96,9 +96,7 @@
    "reel": 18,
    "at": "2026-11-27T19:00Z",
    "topic": "promo: start with one chat"
-  }
- ],
- "scheduled": [
+  },
   {
    "reel": 19,
    "at": "2026-11-28T13:00Z",
@@ -138,7 +136,9 @@
    "reel": 26,
    "at": "2026-12-01T19:00Z",
    "topic": "CRM sync automation"
-  },
+  }
+ ],
+ "scheduled": [
   {
    "reel": 27,
    "at": "2026-12-02T13:00Z",
@@ -159,5 +159,46 @@
   "promo: free consultation chat"
  ],
  "next_reel_number": 29,
- "notes": "Publer free plan: auto first comment allowed only once (reel 2 has it). Do not use auto_comment. Keep 1 minute gap between posts. Max 10 scheduled at once. Run 21 Nov 2026: reels 7-14 built with tools/newreels.py (data + captions-batch2.json) and tools/scenes/scene_gen.js; setup.sh copies them. For reels 15+, add entries to newreels.py R dict and rerun it (it also writes extra_tts.json). Reels 2-4 assumed posted, reel 3 still worth verifying in Publer. Queue after 25 Nov 19:00 UTC is empty: run again by 23 Nov. Run 25 Nov 2026: reels 15-22 built (tools/reels_b3.py holds data, newreels.py execs it; captions in tools/captions-batch3.json). Run setup.sh then copy tools/r*_gen.json and extra_tts.json into /home/claude/reels before tts.py. Posted list for reels 5-12 assumed posted by schedule (not verified). Queue after 29 Nov 19:00 UTC is empty; Zapier trial ends 2 Dec, then cadence drops to about 6/week. Zapier tasks used this run: 16 (8 uploads + 8 posts). Run 28 Nov 2026: reels 23-28 built (tools/reels_b4.py, captions in tools/captions-batch4.json), commit eb1f680, scheduled 30 Nov to 2 Dec at 13:00 and 19:00 UTC. Reel 24 create_post returned an empty payload (no failures key), so verify it exists in Publer, do not recreate blindly. Queue after 2 Dec 19:00 UTC is empty; from 3 Dec cadence is about 6 per week at 13:00 UTC (Mon to Sat). Zapier tasks used this run: 12 (6 uploads + 6 posts). Media ids: r23 6b0a9d8491ea3b76c9e5e254, r24 6b0a9d9191ea3b76c9e5e27e, r25 6b0a9d9de4ba99768ef46b71, r26 6b0a9da8e4ba99768ef46baf, r27 6b0a9db591ea3b76c9e5e2f8, r28 6b0a9dc391ea3b76c9e5e338. For reels 29+, add a tools/reels_b5.py and exec it in newreels.py the same way."
+ "notes": "Publer free plan: auto first comment allowed only once (reel 2 has it). Do not use auto_comment. Keep 1 minute gap between posts. Max 10 scheduled at once. Run 21 Nov 2026: reels 7-14 built with tools/newreels.py (data + captions-batch2.json) and tools/scenes/scene_gen.js; setup.sh copies them. For reels 15+, add entries to newreels.py R dict and rerun it (it also writes extra_tts.json). Reels 2-4 assumed posted, reel 3 still worth verifying in Publer. Queue after 25 Nov 19:00 UTC is empty: run again by 23 Nov. Run 25 Nov 2026: reels 15-22 built (tools/reels_b3.py holds data, newreels.py execs it; captions in tools/captions-batch3.json). Run setup.sh then copy tools/r*_gen.json and extra_tts.json into /home/claude/reels before tts.py. Posted list for reels 5-12 assumed posted by schedule (not verified). Queue after 29 Nov 19:00 UTC is empty; Zapier trial ends 2 Dec, then cadence drops to about 6/week. Zapier tasks used this run: 16 (8 uploads + 8 posts). Run 28 Nov 2026: reels 23-28 built (tools/reels_b4.py, captions in tools/captions-batch4.json), commit eb1f680, scheduled 30 Nov to 2 Dec at 13:00 and 19:00 UTC. Reel 24 create_post returned an empty payload (no failures key), so verify it exists in Publer, do not recreate blindly. Queue after 2 Dec 19:00 UTC is empty; from 3 Dec cadence is about 6 per week at 13:00 UTC (Mon to Sat). Zapier tasks used this run: 12 (6 uploads + 6 posts). Media ids: r23 6b0a9d8491ea3b76c9e5e254, r24 6b0a9d9191ea3b76c9e5e27e, r25 6b0a9d9de4ba99768ef46b71, r26 6b0a9da8e4ba99768ef46baf, r27 6b0a9db591ea3b76c9e5e2f8, r28 6b0a9dc391ea3b76c9e5e338. For reels 29+, add a tools/reels_b5.py and exec it in newreels.py the same way. Run 1 Dec 2026: scheduled UGC reels ugc-r001 to r006 (3,4,5,7,8,9 Dec at 13:00 UTC, both accounts), commit cc287f5. Publer trigger post_scheduled cannot list posts (returns empty), so verify in Publer app. ugc-r002 first upload got a 503 and was retried once (no duplicate). /home/claude/ugc/work was gone: run ugc-engine/bootstrap.sh before rendering ugc-r007 onward (next slot Thu 10 Dec 13:00 UTC). Zapier tasks this run: about 15 (7 uploads, 6 posts, 2 trigger reads). Queue holds 2 (reels 27, 28 on 2 Dec) + 6 UGC = 8 of 10; 2 free slots (ugc-r007 10 Dec, ugc-r008 11 Dec).",
+ "ugc_scheduled": [
+  {
+   "reel": "ugc-r001",
+   "at": "2026-12-03T13:00Z",
+   "topic": "UGC: missed messages"
+  },
+  {
+   "reel": "ugc-r002",
+   "at": "2026-12-04T13:00Z",
+   "topic": "UGC: AI ads look the same"
+  },
+  {
+   "reel": "ugc-r003",
+   "at": "2026-12-05T13:00Z",
+   "topic": "UGC: website visitors leave"
+  },
+  {
+   "reel": "ugc-r004",
+   "at": "2026-12-07T13:00Z",
+   "topic": "UGC: missed message customers leave"
+  },
+  {
+   "reel": "ugc-r005",
+   "at": "2026-12-08T13:00Z",
+   "topic": "UGC: website brochure vs salesperson"
+  },
+  {
+   "reel": "ugc-r006",
+   "at": "2026-12-09T13:00Z",
+   "topic": "UGC: ads fail"
+  }
+ ],
+ "ugc_next": 7,
+ "ugc_media_ids": {
+  "r001": "6b0f2bd830f2f35200462c44",
+  "r002": "6b0f2c2fae875fbe6493933b",
+  "r003": "6b0f2bf3ae875fbe6493928a",
+  "r004": "6b0f2c03ae875fbe649392c9",
+  "r005": "6b0f2c10f4dd2ff6a5477916",
+  "r006": "6b0f2c1eae875fbe64939315"
+ }
 }
