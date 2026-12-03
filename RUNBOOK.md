@@ -1,3 +1,6 @@
+# IMPORTANT (applies to every scheduled task that reads this file)
+Old-style reels (numbers 29+) are RETIRED. Abyan approved the UGC style on 29 Nov 2026 and said: Claude makes all decisions, approve everything, never wait for him. Every run: schedule ONLY the next UGC reels (state.json ugc_next, files reels/ugc-rNNN.mp4, captions tools/captions-ugc-bank.json) up to Publer's cap of 10, Mon to Sat 13:00 UTC, no auto_comment, no tap-the-link CTA. Several scheduled tasks read this file, so before creating any post check state.json (git pull first) and Publer so a reel is never scheduled twice. If ugc_next is within 8 of ugc_hosted_through, run ugc-engine/bootstrap.sh and render more. Report to Abyan briefly, starting with Abyan!, no em dashes, ending with a Your next task section.
+
 # Workflotics reel automation runbook
 
 Owner: Abyan (hello@workflotics.com). Goal: fully automatic reels to Instagram + LinkedIn via ZapierW (Publer). Abyan only checks occasionally. Never ask him questions, decide and act.
