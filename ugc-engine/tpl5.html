@@ -247,7 +247,7 @@ async function frame(t){
    if(s.tin==='glitch'&&lt>=0&&lt<.28){r.transform=`translateX(${Math.sin(lt*180)*18}px)`;r.filter=`hue-rotate(${Math.sin(lt*90)*40}deg) saturate(1.6)`}
    if(s.tin==='cut'&&lt>=0&&lt<.18)fl=Math.max(fl,.3*(1-lt/.18))}
   else{const kk=eo(E(0,.35,lt)),ko=1-E(dur-.25,dur,lt);o.outer.style.opacity=kk*ko;o.outer.style.transform=`translateX(${(1-kk)*(s.x<540?-160:160)}px)`}});
- {const cover=SC.some(o=>o.full&&T>=o.s.t0+(o.s.dIn||0)+.05&&T<o.s.t1&&T<C.endT0);vg.style.display=cover?'none':'block';if(AMB&&!cover)AMB.draw(T,99)}
+ {const cover=SC.some(o=>o.full&&T>=o.s.t0&&T<o.s.t1+(o.s.dOut||0)&&T<C.endT0);vg.style.display=cover?'none':'block';if(AMB&&!cover)AMB.draw(T,99)}
  // flash on segment jump cuts (face to face)
  for(const s of C.segs){if(s.flash){const d=T-s.t0;if(d>=0&&d<.16)fl=Math.max(fl,.25*(1-d/.16))}}
  await Promise.all(PEND.splice(0));$('flash').style.opacity=fl;
