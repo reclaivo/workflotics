@@ -11,6 +11,9 @@ CH=[[['u','Hi, are you open today?'],['a','Yes! How can I help?'],['u','Can I bo
  [['u','Do you have availability Friday?'],['a','Yes, 10 AM or 2 PM.'],['u','2 PM please'],['a','Booked. See you then ✓']],
  [['u','What are your prices?'],['a','Happy to help. Here is our menu.'],['u','Great, send me a quote'],['a','Sent. Anything else?']],
  [['u','Is anyone there?'],['a','Yes, I am here 24/7.'],['u','I need to reschedule'],['a','All done. New time confirmed ✓']]]
+CLIPS=['candle-vertical','candle-making','olive-soap','candle-forest']
+import os
+VIDN=[int(x) for x in os.environ.get('VIDN','').split(',') if x]
 def beh(t,i,r):
     a=(i,0);b=(i,'end')
     if t=='clock':return B_('clock',a,b,x=0,y=-330,sc=.8)
@@ -23,13 +26,15 @@ def ful(t,i,r,k):
     if t=='chat':return F('chat',a,b,title='AI CHATBOT',tin=tin,msgs=CH[r['chat']])
     if t=='web':return F('web',a,b,title='AI WEBSITE',tin=tin)
     if t=='stat':return F('stat',a,b,title=TT[th][0],val=0,suf='',label=LAB[th],pct=.03,tin=tin)
+    if t=='vid':return F('vid',a,b,title='AI VIDEO ADS',tin=tin,clip=CLIPS[(i*5+r['n'])%4],off=(r['n']*37)%200,chip='Made with AI')
     if t=='bars':return F('bars',a,b,title='FAST WINS',n='FAST',tin=tin)
     return F('core',a,b,title=TT[th][k],tin=tin)
 B_=B  # placeholder replaced below
 from plan5 import B as _Bf
 B_=_Bf
 def build(n):
-    r=RS[n];th=r['theme']
+    r=dict(RS[n]);th=r['theme']
+    if n in VIDN or (n%3==0 and not os.environ.get('NOVID')):r['ful']=[r['ful'][0],'vid']
     h=seg(r['H'],zz=(1.0,r['zz']));v1=V(h,r['v1'],r['v1t'],kws(r['v1t']))
     s=seg(r['S']);v2=V(s,r['v2'],r['v2t'],kws(r['v2t']));c=seg(r['C'])
     sc=[beh(r['beh'][0],0,r),ful(r['ful'][0],1,r,0),beh(r['beh'][1],2,r),ful(r['ful'][1],3,r,1),beh(r['beh'][2],4,r)]
