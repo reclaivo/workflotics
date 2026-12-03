@@ -48,3 +48,11 @@ NOT a B-roll cutaway. Abyan wants his sample AI ad videos shown INSIDE a device 
 
 ## Naming (Abyan, 3 Dec)
 Never say 'AI ad videos' or 'AI product images' in on-screen text, website copy or videos. Say 'Premium product videos' and 'Premium product images' (and 'Premium websites'). Spoken lines in existing voiceover are unchanged.
+
+## Website delivery rules (Abyan, 3 Dec) - ALWAYS follow
+1. Website work comes first. When he reports a website problem, fix and deliver the full zip BEFORE any reel or video work.
+2. Zip = the ENTIRE site with files at the TOP LEVEL (no wrapper folder like site3/). Never send only changed files.
+3. Rename every changed or new asset (new -vN suffix, never reuse a name). Avoid words like ad, ads, chatbot in image file names (blockers and caches break them).
+4. Before sending: run a missing-asset check (every /assets/... reference in html/css/js must exist in the zip), screenshot the home page desktop and mobile after scrolling, and confirm every tile image and the hero video load.
+5. Videos rendered from the site assets must never reference a file that was renamed or deleted: re-render after any rename.
+6. Captions show times as "2 AM", never spelled out. The hero video and website videos never show the word "AI".
