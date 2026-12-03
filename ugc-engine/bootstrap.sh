@@ -3,7 +3,7 @@
 set -e
 R=/home/claude/ugc; W=$R/work; E=/home/claude/workflotics/ugc-engine
 mkdir -p $W/img $R/vo
-cp $E/*.py $E/*.sh $E/*.html $E/*.js $E/*.json $W/ ; cp $E/img/*.webp $W/img/
+cp $E/*.py $E/*.sh $E/*.html $E/*.js $E/*.json $W/ ; cp $E/img/*.webp $W/img/; mkdir -p $W/broll; cp $E/broll/*.mp4 $W/broll/
 for f in $E/vo/*.mp3; do ffmpeg -v error -y -i $f -ar 44100 -ac 1 $R/vo/$(basename $f .mp3).wav; done
 pip install rembg soundfile scipy onnxruntime opencv-python-headless --break-system-packages -q || true
 cd $W && npm install three@0.160.0 @fontsource/space-grotesk --silent
