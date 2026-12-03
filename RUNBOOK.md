@@ -56,3 +56,9 @@ Never say 'AI ad videos' or 'AI product images' in on-screen text, website copy 
 4. Before sending: run a missing-asset check (every /assets/... reference in html/css/js must exist in the zip), screenshot the home page desktop and mobile after scrolling, and confirm every tile image and the hero video load.
 5. Videos rendered from the site assets must never reference a file that was renamed or deleted: re-render after any rename.
 6. Captions show times as "2 AM", never spelled out. The hero video and website videos never show the word "AI".
+
+## On-screen text rules (Abyan, 3 Dec) - ALWAYS follow
+- Times, numbers, prices and similar are written the normal way on screen: "2 AM", "3 PM", "24/7", "10", "£3,000". Never spelled out ("two AM") in captions, titles or website copy. The voiceover still says them naturally.
+- The word "AI" never appears in hero/website video text or captions.
+- Captions are ONE line only (about 30 characters max), never 2 to 4 lines.
+- Check every caption of every new video for these before sending.
