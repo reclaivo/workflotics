@@ -62,3 +62,6 @@ Never say 'AI ad videos' or 'AI product images' in on-screen text, website copy 
 - The word "AI" never appears in hero/website video text or captions.
 - Captions are ONE line only (about 30 characters max), never 2 to 4 lines.
 - Check every caption of every new video for these before sending.
+
+## Recycling rule (3 Dec 2026)
+New-format reel bank: 90 reels (ugc-nNNN.mp4), each different. Post in state.json ugc_order. After all 90 are posted (about 3 months), start again from reel 1 in the same order and reword the caption slightly each time (same facts, new wording and hashtags order). Never render in scheduled runs: only upload_media and create_post.
