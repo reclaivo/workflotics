@@ -6,7 +6,7 @@ import sys, subprocess, os, json
 inp, out, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
 here = os.path.dirname(os.path.abspath(__file__))
 clips = [("candle-vertical", 1), ("candle-making", 1), ("olive-soap", 0), ("candle-forest", 0)]
-if n % 3 != 0:
+if n % 3 != 0 and os.environ.get("FORCE") != "1":
     subprocess.run(["cp", inp, out]); print("no broll", n); sys.exit(0)
 name, vert = clips[(n // 3) % len(clips)]
 dur = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",inp]).decode())
