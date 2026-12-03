@@ -106,7 +106,7 @@ mk('m1',[
  B('ads',(0,0),(0,'end'),x=0,y=-300,sc=.62),
  F('stat',(1,.9),(1,'end'),title='AD SHOOTS COST',pre='£',val=3000,suf='+',label='for one photoshoot',pct=.9,tin='push'),
  F('cube',(2,0),(2,'end'),title='AI MAKES IT IN A DAY',tin='zoom'),
- F('ads',(3,0),(3,'end'),title='AI ADS AND IMAGES',tin='whip'),
+ F('ads',(3,0),(3,'end'),title='PREMIUM PRODUCT ADS',tin='whip'),
  B('cube',(4,0),(4,'end'),x=0,y=-330,sc=.85),
  B('big',(5,0),(5,'end'),text='AI',size=480,y=-250,x=0,sc=1.0),
 ],"Your ads look like<br><b>everyone else's.</b>",theme=0,flashes=(1,4,5))

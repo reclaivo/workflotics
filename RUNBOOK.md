@@ -45,3 +45,6 @@ Captions for all 90 reels: tools/captions-ugc-bank.json (key ugc-rNNN; generated
 
 ## Video ad mock-ups (Abyan's request, 3 Dec)
 NOT a B-roll cutaway. Abyan wants his sample AI ad videos shown INSIDE a device mock-up (phone for vertical clips, browser window for widescreen clips) as a full scene, like the website mock-up, muted, with two floating product images. Scene type 'vid' in tpl5.html, planned by plan_bank.py for every reel whose number is divisible by 3 (set VIDN=1,2,3 to force other reels). Source clips: ugc-engine/vid/*.mp4, frames extracted to work/vframes by bootstrap.sh.
+
+## Naming (Abyan, 3 Dec)
+Never say 'AI ad videos' or 'AI product images' in on-screen text, website copy or videos. Say 'Premium product videos' and 'Premium product images' (and 'Premium websites'). Spoken lines in existing voiceover are unchanged.

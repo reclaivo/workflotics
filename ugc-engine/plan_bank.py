@@ -5,7 +5,7 @@ KW=['AI','customers','customer','ads','ad','website','leads','reply','replies','
 def kws(txt):return [w for w in KW if re.search(r'\b'+re.escape(w)+r'\b',txt)][:3]
 def seg(i,zz=None):
     src,ps=LN[i];ps=[tuple(p) for p in ps];return S(src,ps,kws(' '.join(p[2] for p in ps)),zz=zz)
-TT={'C':('AI REPLIES','INSTANT ANSWERS'),'A':('AI ADS','BUILT WITH AI'),'W':('AI WEBSITE','SMART SITES')}
+TT={'C':('AI REPLIES','INSTANT ANSWERS'),'A':('PREMIUM PRODUCT ADS','BUILT WITH AI'),'W':('AI WEBSITE','SMART SITES')}
 LAB={'C':'replies sent','A':'ads created','W':'leads captured'}
 CH=[[['u','Hi, are you open today?'],['a','Yes! How can I help?'],['u','Can I book tomorrow?'],['a','Done. Booked for 3 PM ✓']],
  [['u','Do you have availability Friday?'],['a','Yes, 10 AM or 2 PM.'],['u','2 PM please'],['a','Booked. See you then ✓']],
@@ -26,7 +26,7 @@ def ful(t,i,r,k):
     if t=='chat':return F('chat',a,b,title='AI CHATBOT',tin=tin,msgs=CH[r['chat']])
     if t=='web':return F('web',a,b,title='AI WEBSITE',tin=tin)
     if t=='stat':return F('stat',a,b,title=TT[th][0],val=0,suf='',label=LAB[th],pct=.03,tin=tin)
-    if t=='vid':return F('vid',a,b,title='AI VIDEO ADS',tin=tin,clip=CLIPS[(i*5+r['n'])%4],off=(r['n']*37)%200,chip='Made with AI')
+    if t=='vid':return F('vid',a,b,title='PREMIUM PRODUCT VIDEOS',tin=tin,clip=CLIPS[(i*5+r['n'])%4],off=(r['n']*37)%200,chip='Made with AI')
     if t=='bars':return F('bars',a,b,title='FAST WINS',n='FAST',tin=tin)
     return F('core',a,b,title=TT[th][k],tin=tin)
 B_=B  # placeholder replaced below
