@@ -65,3 +65,6 @@ Never say 'AI ad videos' or 'AI product images' in on-screen text, website copy 
 
 ## Recycling rule (3 Dec 2026)
 New-format reel bank: 90 reels (ugc-nNNN.mp4), each different. Post in state.json ugc_order. After all 90 are posted (about 3 months), start again from reel 1 in the same order and reword the caption slightly each time (same facts, new wording and hashtags order). Never render in scheduled runs: only upload_media and create_post.
+
+## Render on demand (new format)
+Scheduled runs render only the reels they need. First: `sh reel-engine/setup.sh` (rebuilds /tmp/w, about 1 minute). Then per reel NNN (not yet in reels/): `cd /tmp/w && ./rr.sh bNNN 8900+NNN specs/bank/rNNN.json bank/ugc-rNNN.mp4` (about 80 s; run in background and wait), check one frame at 5 s, copy to reels/ugc-nNNN.mp4, commit and push BEFORE upload_media. Never mass-render.
