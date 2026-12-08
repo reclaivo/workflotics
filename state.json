@@ -210,6 +210,26 @@
    "reel": "ugc-n015",
    "at": "2026-12-13T13:00Z",
    "format": "new"
+  },
+  {
+   "reel": "ugc-n026",
+   "at": "2026-12-14T13:00Z",
+   "format": "new"
+  },
+  {
+   "reel": "ugc-n016",
+   "at": "2026-12-15T13:00Z",
+   "format": "new"
+  },
+  {
+   "reel": "ugc-n030",
+   "at": "2026-12-16T13:00Z",
+   "format": "new"
+  },
+  {
+   "reel": "ugc-n017",
+   "at": "2026-12-17T13:00Z",
+   "format": "new"
   }
  ],
  "ugc_next": 9,
@@ -340,6 +360,6 @@
   86,
   90
  ],
- "ugc_next_index": 10,
- "notes_new_format": "New-format bank: reels/ugc-nNNN.mp4, captions tools/captions-ugc-bank.json key ugc-rNNN. Post daily 13:00 UTC incl Sundays. Next after n015: order index 10 (n026). Render rest of bank in a working session, then scheduled runs only upload+create_post. Recycle from reel 1 after 90 with reworded captions."
+ "ugc_next_index": 14,
+ "notes_new_format": "New-format bank: reels/ugc-nNNN.mp4, captions tools/captions-ugc-bank.json key ugc-rNNN. Post daily 13:00 UTC incl Sundays. Next after n015: order index 10 (n026). Render rest of bank in a working session, then scheduled runs only upload+create_post. Recycle from reel 1 after 90 with reworded captions. Run 8 Dec 2026: scheduled n026, n016, n030, n017 for 14 to 17 Dec (media @4834dbf, failures empty). Next: order index 14 (n019) on 18 Dec."
 }
