@@ -68,3 +68,6 @@ New-format reel bank: 90 reels (ugc-nNNN.mp4), each different. Post in state.jso
 
 ## Render on demand (new format)
 Scheduled runs render only the reels they need. First: `sh reel-engine/setup.sh` (rebuilds /tmp/w, about 1 minute). Then per reel NNN (not yet in reels/): `cd /tmp/w && ./rr.sh bNNN 8900+NNN specs/bank/rNNN.json bank/ugc-rNNN.mp4` (about 80 s; run in background and wait), check one frame at 5 s, copy to reels/ugc-nNNN.mp4, commit and push BEFORE upload_media. Never mass-render.
+
+## Landscape format (from 8 Dec 2026)
+New reels are plain 16:9 (1280x720), NO black bars (rr.sh updated). Instagram adds its own bars in Reels and LinkedIn shows landscape natively. Reels scheduled up to 13 Dec (n012 n009 n014 n010 n018 n011 n020 n013 n024 n015) stay in the old black-bar format. Every later reel is rendered fresh in landscape; any old-format file for an unscheduled number was removed so it re-renders.
