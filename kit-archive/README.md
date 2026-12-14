@@ -9,4 +9,6 @@ Files in zips/:
 - UI_libraries_skills.zip: UI effect libraries skill
 - Claude_design_plugins.zip and Claude_design_plugins_plus.zip: design plugin skills
 
+v4.1 (14 Dec 2026): updated Reel Studio with the rule below applied (v4.1/, rejoin with cat parts). Original v4 kept untouched in zips/.
+
 Rule from Abyan: website scroll videos replace website screenshots in reels. Workflow animation, audits and pay per meeting chatbot are real Workflotics services and may be shown, using the visuals from the website.
