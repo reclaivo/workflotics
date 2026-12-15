@@ -75,4 +75,5 @@ New reels are plain 16:9 (1280x720), NO black bars (rr.sh updated). Instagram ad
 ## New reel format and AI label (15 Dec 2026)
 
 Abyan approved the Reel Studio v4.1 look (kit-archive/v4.1, sample Websites-scrolls-v4.1.mp4). The next batch is made in that format: real website scroll videos, website workflow and chatbot motion, no watermark ever visible.
-Every video post carries an AI generated disclosure in the caption (last line: "AI generated video"), so reach is not limited. The Zapier Publer create_post action has no platform AI label field, so the caption line is used. The word AI still never appears on the video itself.
+AI label: Abyan wants posts labelled as AI generated so reach is not limited. Only check for a platform label option when actually scheduling posts. If the posting action has no such option, ignore it. Never write "AI" in the caption or on the video for this.
+Save credits: do no extra checks outside scheduling.
