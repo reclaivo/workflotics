@@ -71,3 +71,8 @@ Scheduled runs render only the reels they need. First: `sh reel-engine/setup.sh`
 
 ## Landscape format (from 8 Dec 2026)
 New reels are plain 16:9 (1280x720), NO black bars (rr.sh updated). Instagram adds its own bars in Reels and LinkedIn shows landscape natively. Reels scheduled up to 13 Dec (n012 n009 n014 n010 n018 n011 n020 n013 n024 n015) stay in the old black-bar format. Every later reel is rendered fresh in landscape; any old-format file for an unscheduled number was removed so it re-renders.
+
+## New reel format and AI label (15 Dec 2026)
+
+Abyan approved the Reel Studio v4.1 look (kit-archive/v4.1, sample Websites-scrolls-v4.1.mp4). The next batch is made in that format: real website scroll videos, website workflow and chatbot motion, no watermark ever visible.
+Every video post carries an AI generated disclosure in the caption (last line: "AI generated video"), so reach is not limited. The Zapier Publer create_post action has no platform AI label field, so the caption line is used. The word AI still never appears on the video itself.
