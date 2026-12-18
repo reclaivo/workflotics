@@ -230,6 +230,51 @@
    "reel": "ugc-n017",
    "at": "2026-12-17T13:00Z",
    "format": "new"
+  },
+  {
+   "reel": "ugc-n032",
+   "at": "2026-12-19T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n019",
+   "at": "2026-12-20T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n036",
+   "at": "2026-12-21T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n021",
+   "at": "2026-12-22T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n038",
+   "at": "2026-12-23T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n022",
+   "at": "2026-12-24T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n042",
+   "at": "2026-12-25T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n023",
+   "at": "2026-12-26T13:00Z",
+   "format": "v4.1"
+  },
+  {
+   "reel": "ugc-n044",
+   "at": "2026-12-27T13:00Z",
+   "format": "v4.1"
   }
  ],
  "ugc_next": 9,
@@ -361,5 +406,5 @@
   90
  ],
  "ugc_next_index": 14,
- "notes_new_format": "New-format bank: reels/ugc-nNNN.mp4, captions tools/captions-ugc-bank.json key ugc-rNNN. Post daily 13:00 UTC incl Sundays. Next after n015: order index 10 (n026). Render rest of bank in a working session, then scheduled runs only upload+create_post. Recycle from reel 1 after 90 with reworded captions. Run 8 Dec 2026: scheduled n026, n016, n030, n017 for 14 to 17 Dec (media @4834dbf, failures empty). Next: order index 14 (n019) on 18 Dec."
+ "notes_new_format": "New-format bank: reels/ugc-nNNN.mp4, captions tools/captions-ugc-bank.json key ugc-rNNN. Post daily 13:00 UTC incl Sundays. Next after n015: order index 10 (n026). Render rest of bank in a working session, then scheduled runs only upload+create_post. Recycle from reel 1 after 90 with reworded captions. Run 8 Dec 2026: scheduled n026, n016, n030, n017 for 14 to 17 Dec (media @4834dbf, failures empty). Next: order index 14 (n019) on 18 Dec. Run 18 Dec 2026 (v4.1 studio, 16:9 1920x1080): scheduled n032 n019 n036 n021 n038 n022 n042 n023 n044 for 19 to 27 Dec 13:00 UTC, both accounts, jsDelivr pinned per-file commits (see git log reels/). Plans in studio-plans/, captions tools/captions-ugc-v41-w1.json (no AI wording). Man (presenter 3) used in 5 of 9, picked ads reels 32,36,38,42,44 ahead of order. Skipped in ugc_order and still unscheduled: 25,27,28,29 (next runs pick them). 18 Dec 13:00 slot was missed (queue ended 17 Dec). Publer has no AI label option in create_post. Next run: queue ends 27 Dec; run again by 24 Dec."
 }
